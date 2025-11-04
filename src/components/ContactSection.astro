@@ -1,0 +1,12 @@
+---
+interface Props {
+	text?: string;
+}
+
+const { text = "برای اطلاعات بیشتر با ما در تماس باشید" } = Astro.props;
+---
+
+<div class="text-center mt-8 text-gray-600">
+	<p>{text}</p>
+</div>
+

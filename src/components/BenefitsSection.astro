@@ -1,0 +1,51 @@
+---
+interface Benefit {
+	icon: string;
+	title: string;
+	description: string;
+}
+
+interface Props {
+	title?: string;
+	benefits?: Benefit[];
+}
+
+const {
+	title = "چرا منو؟",
+	benefits = [
+		{
+			icon: "⚡",
+			title: "سریع و آسان",
+			description: "راه‌اندازی در کمتر از ۵ دقیقه"
+		},
+		{
+			icon: "💬",
+			title: "در تلگرام",
+			description: "همه در تلگرام هستند، بدون نیاز به اپلیکیشن جدید"
+		},
+		{
+			icon: "💰",
+			title: "مقرون به صرفه",
+			description: "قیمت مناسب برای همه کسب‌وکارها"
+		}
+	]
+} = Astro.props;
+---
+
+<div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+	<h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">
+		{title}
+	</h2>
+	<div class="grid md:grid-cols-3 gap-6">
+		{benefits.map((benefit) => (
+			<div class="text-center p-6">
+				<div class="text-4xl mb-4">{benefit.icon}</div>
+				<h3 class="text-xl font-bold text-gray-900 mb-2">{benefit.title}</h3>
+				<p class="text-gray-600">
+					{benefit.description}
+				</p>
+			</div>
+		))}
+	</div>
+</div>
+

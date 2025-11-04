@@ -1,0 +1,59 @@
+---
+interface Props {
+	telegramBotLink?: string;
+}
+
+const { telegramBotLink = "https://t.me/your_bot_username" } = Astro.props;
+---
+
+<section class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-8">
+	<div class="text-center mb-8">
+		<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">تجربه‌ای تعاملی روی میز شما</h2>
+		<p class="text-gray-600 text-lg">منو فقط یک لیست نیست؛ یک گفت‌وگوی خوشمزه است!</p>
+	</div>
+
+	<div class="grid md:grid-cols-3 gap-6">
+		<!-- Chat with GPT-5 -->
+		<div class="p-6 rounded-xl border border-gray-100 bg-gradient-to-b from-indigo-50 to-white">
+			<div class="text-4xl mb-4">🤖</div>
+			<h3 class="text-xl font-bold text-gray-900 mb-2">گفت‌وگو با مونا (GPT‑5)</h3>
+			<p class="text-gray-700 leading-relaxed mb-4">
+				نمی‌دانید چه سفارش بدهید؟ با دستیار هوشمند صحبت کنید تا بر اساس سلیقه‌تان،
+				پیشنهادهای خوشمزه و ترکیب‌های خاص پیشنهاد دهد.
+			</p>
+			<ul class="text-sm text-gray-600 space-y-2">
+				<li class="flex gap-2"><span class="text-green-500">✓</span> پیشنهاد بر اساس ذائقه و رژیم غذایی</li>
+				<li class="flex gap-2"><span class="text-green-500">✓</span> جفت‌سازی نوشیدنی با غذا</li>
+				<li class="flex gap-2"><span class="text-green-500">✓</span> انتخاب اقتصادی و مقرون‌به‌صرفه</li>
+			</ul>
+		</div>
+
+		<!-- Table live view -->
+		<div class="p-6 rounded-xl border border-gray-100 bg-gradient-to-b from-blue-50 to-white">
+			<div class="text-4xl mb-4">👥</div>
+			<h3 class="text-xl font-bold text-gray-900 mb-2">همه می‌بینند چه چیزی انتخاب شده</h3>
+			<p class="text-gray-700 leading-relaxed mb-4">
+				هم‌میزی‌ها در یک نمای زنده، انتخاب‌های یکدیگر را می‌بینند؛ انتخاب‌ها هماهنگ‌تر، تجربه جمعی لذت‌بخش‌تر.
+			</p>
+			<ul class="text-sm text-gray-600 space-y-2">
+				<li class="flex gap-2"><span class="text-green-500">✓</span> نمایش هم‌زمان انتخاب‌ها روی میز</li>
+				<li class="flex gap-2"><span class="text-green-500">✓</span> جلوگیری از سفارش‌های تکراری</li>
+				<li class="flex gap-2"><span class="text-green-500">✓</span> هم‌فکری سریع برای انتخاب مشترک</li>
+			</ul>
+		</div>
+
+		<!-- Simple registration flow -->
+		<div class="p-6 rounded-xl border border-gray-100 bg-gradient-to-b from-emerald-50 to-white">
+			<div class="text-4xl mb-4">📩</div>
+			<h3 class="text-xl font-bold text-gray-900 mb-2">ثبت رستوران در ۲ قدم ساده</h3>
+			<ol class="text-gray-700 leading-relaxed mb-4 list-decimal pr-5 space-y-2">
+				<li>در تلگرام پیام بدهید و نام مجموعه را بفرستید.</li>
+				<li>PDF منوی خود را ارسال کنید. تمام! 🎉</li>
+			</ol>
+			<a href={telegramBotLink} class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-5 py-3 rounded-lg transition-colors shadow">
+				شروع ثبت‌نام
+				<span>↗</span>
+			</a>
+		</div>
+	</div>
+</section>
