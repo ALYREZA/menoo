@@ -1,46 +1,65 @@
-# Astro Starter Kit: Basics
+# Menoo
 
+Landing website for Menoo — QR menu for cafes and restaurants inside Telegram.
+
+## Tech Stack
+- **Astro**: ^5.x
+- **React**: ^19.x (via `@astrojs/react`)
+- **Tailwind CSS**: ^4.x (Vite plugin, class-based dark mode)
+- **Deployment**: Vercel (`@astrojs/vercel` adapter with web analytics enabled)
+
+## Quick Start
 ```sh
-pnpm create astro@latest -- --template basics
+pnpm install
+pnpm dev
 ```
+Dev server runs at `http://localhost:4321`.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Scripts
+- `pnpm dev`: Start the dev server
+- `pnpm build`: Production build to `./dist`
+- `pnpm preview`: Preview the production build
+- `pnpm astro`: Run Astro CLI (e.g., `pnpm astro check`)
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
+## Project Structure
 ```text
 /
 ├── public/
 │   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
+├── src/
+│   ├── assets/
+│   │   ├── astro.svg
+│   │   └── background.svg
+│   ├── components/
+│   │   ├── BenefitsSection.astro
+│   │   ├── ContactSection.astro
+│   │   ├── DarkModeToggle.astro
+│   │   ├── FeatureSection.astro
+│   │   ├── Footer.astro
+│   │   ├── Hero.astro
+│   │   ├── InteractiveFeatures.astro
+│   │   └── Welcome.astro
+│   ├── layouts/
+│   │   └── Layout.astro
+│   ├── pages/
+│   │   └── index.astro
+│   └── style/
+│       └── global.css
+├── astro.config.mjs
+├── tailwind.config.js
 └── package.json
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Notable Implementation Details
+- **RTL + Persian**: The site uses `lang="fa"` and `dir="rtl"` in `src/layouts/Layout.astro` and the Vazirmatn font.
+- **Dark mode**: Class-based dark mode (`html.dark`) with a `DarkModeToggle` component.
+- **Styling**: Tailwind v4 via Vite plugin configured in `astro.config.mjs`.
 
-## 🧞 Commands
+## Deployment
+This project is configured for Vercel via `@astrojs/vercel`. To deploy:
+1. Push to a Git repository (e.g., GitHub).
+2. Create a Vercel project and import the repo.
+3. Framework preset: Astro; Build command: `pnpm build`; Output: `dist`.
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## License
+Proprietary. All rights reserved.
