@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+/* Tailwind CSS v4: enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Telegram color scheme */
+:root {
+	--tg-blue: #3390ec;
+	--tg-blue-hover: #2a7dd8;
+	--tg-bg-light: #ffffff;
+	--tg-bg-secondary-light: #f0f0f0;
+	--tg-text-primary-light: #000000;
+	--tg-text-secondary-light: #707579;
+	--tg-border-light: #e4e4e4;
+}
+
+.dark {
+	--tg-blue: #3390ec;
+	--tg-blue-hover: #2a7dd8;
+	--tg-bg-light: #17212b;
+	--tg-bg-secondary-light: #0e1621;
+	--tg-text-primary-light: #ffffff;
+	--tg-text-secondary-light: #a8a8a8;
+	--tg-border-light: #2b2b2b;
+}

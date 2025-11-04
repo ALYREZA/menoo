@@ -6,65 +6,65 @@ interface Props {
 const { telegramBotLink = "https://t.me/your_bot_username" } = Astro.props;
 ---
 
-<footer class="mt-12 pt-8 border-t border-gray-200">
-	<div class="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl p-8 md:p-12">
-		<div class="text-center mb-8">
-			<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+<footer class="mt-4 pt-6 border-t border-[#e4e4e4] dark:border-[#2b2b2b]">
+	<div class="bg-[#ffffff] dark:bg-[#17212b] rounded-xl p-6 md:p-8 shadow-sm">
+		<div class="text-center mb-6">
+			<h2 class="text-2xl md:text-3xl font-bold text-[#000000] dark:text-[#ffffff] mb-3">
 				چرا منوی QR؟ چرا این تکنولوژی؟
 			</h2>
-			<p class="text-lg text-gray-700 max-w-2xl mx-auto">
+			<p class="text-[#707579] dark:text-[#a8a8a8] max-w-2xl mx-auto">
 				دنیا به سمت دیجیتالی‌سازی پیش می‌رود. وقت آن است که منوی شما هم با این روند همراه شود.
 			</p>
 		</div>
 
-		<div class="grid md:grid-cols-2 gap-8 mb-8">
+		<div class="grid md:grid-cols-2 gap-6 mb-6">
 			<!-- Why QR Menu -->
-			<div class="space-y-6">
-				<h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-					<span class="text-3xl">📱</span>
+			<div class="space-y-4">
+				<h3 class="text-xl font-semibold text-[#000000] dark:text-[#ffffff] mb-3 flex items-center gap-2">
+					<span class="text-2xl">📱</span>
 					چرا منوی QR؟
 				</h3>
-				<div class="space-y-4">
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-							<span class="text-blue-600 font-bold">1</span>
+				<div class="space-y-3">
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">1</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">بهداشت و ایمنی</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">بهداشت و ایمنی</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								دیگر نیازی به منوی کاغذی که در دست همه می‌چرخد نیست. هر مشتری منوی اختصاصی خود را در تلفن‌اش دارد.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-							<span class="text-blue-600 font-bold">2</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">2</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">به‌روزرسانی فوری</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">به‌روزرسانی فوری</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								قیمت تغییر کرد؟ آیتم جدید اضافه شد؟ بدون چاپ جدید، بلافاصله همه‌جا به‌روز می‌شود.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-							<span class="text-blue-600 font-bold">3</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">3</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">صرفه‌جویی در هزینه</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">صرفه‌جویی در هزینه</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								دیگر نیازی به چاپ، لمینیت و تعویض منوهای کاغذی نیست. یک QR کد برای همیشه.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-							<span class="text-blue-600 font-bold">4</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">4</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">تجربه بهتر مشتری</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">تجربه بهتر مشتری</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								تصاویر با کیفیت، توضیحات کامل، و امکان جستجو در منو. همه چیز در یک نگاه.
 							</p>
 						</div>
@@ -73,52 +73,52 @@ const { telegramBotLink = "https://t.me/your_bot_username" } = Astro.props;
 			</div>
 
 			<!-- Why This Technology -->
-			<div class="space-y-6">
-				<h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-					<span class="text-3xl">🚀</span>
+			<div class="space-y-4">
+				<h3 class="text-xl font-semibold text-[#000000] dark:text-[#ffffff] mb-3 flex items-center gap-2">
+					<span class="text-2xl">🚀</span>
 					چرا این تکنولوژی؟
 				</h3>
-				<div class="space-y-4">
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
-							<span class="text-emerald-600 font-bold">1</span>
+				<div class="space-y-3">
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">1</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">تلگرام در دسترس همه</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">تلگرام در دسترس همه</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								نیازی به دانلود اپلیکیشن جدید نیست. همه در تلگرام هستند و می‌توانند فوراً منو را ببینند.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
-							<span class="text-emerald-600 font-bold">2</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">2</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">هوش مصنوعی برای انتخاب بهتر</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">هوش مصنوعی برای انتخاب بهتر</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								مونا (GPT-5) به مشتریان کمک می‌کند تا بهترین انتخاب را بر اساس سلیقه و نیازشان داشته باشند.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
-							<span class="text-emerald-600 font-bold">3</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">3</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">تجربه اجتماعی دور میز</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">تجربه اجتماعی دور میز</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								همه می‌توانند انتخاب‌های یکدیگر را ببینند و تجربه سفارش را به یک لحظه جمعی تبدیل کنند.
 							</p>
 						</div>
 					</div>
-					<div class="flex gap-4">
-						<div class="flex-shrink-0 w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
-							<span class="text-emerald-600 font-bold">4</span>
+					<div class="flex gap-3">
+						<div class="flex-shrink-0 w-8 h-8 bg-[#f0f0f0] dark:bg-[#0e1621] rounded-full flex items-center justify-center border border-[#e4e4e4] dark:border-[#2b2b2b]">
+							<span class="text-[#3390ec] font-semibold text-sm">4</span>
 						</div>
 						<div>
-							<h4 class="font-bold text-gray-900 mb-1">راه‌اندازی فوق‌العاده ساده</h4>
-							<p class="text-gray-700 text-sm leading-relaxed">
+							<h4 class="font-semibold text-[#000000] dark:text-[#ffffff] mb-1 text-sm">راه‌اندازی فوق‌العاده ساده</h4>
+							<p class="text-[#707579] dark:text-[#a8a8a8] text-xs leading-relaxed">
 								فقط یک پیام در تلگرام و ارسال PDF. بدون نیاز به مهارت فنی یا وقت زیاد.
 							</p>
 						</div>
@@ -127,25 +127,25 @@ const { telegramBotLink = "https://t.me/your_bot_username" } = Astro.props;
 			</div>
 		</div>
 
-		<div class="bg-white rounded-xl p-6 md:p-8 border border-gray-200">
+		<div class="bg-[#f0f0f0] dark:bg-[#0e1621] rounded-lg p-5 border border-[#e4e4e4] dark:border-[#2b2b2b]">
 			<div class="text-center">
-				<h3 class="text-xl font-bold text-gray-900 mb-3">
+				<h3 class="text-lg font-semibold text-[#000000] dark:text-[#ffffff] mb-2">
 					آماده شروع هستید؟
 				</h3>
-				<p class="text-gray-600 mb-6">
+				<p class="text-[#707579] dark:text-[#a8a8a8] mb-5 text-sm">
 					همین حالا در تلگرام با ما تماس بگیرید و منوی خود را به دنیای دیجیتال بیاورید
 				</p>
 				<a 
 					href={telegramBotLink}
-					class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-lg transition-colors text-lg shadow-lg"
+					class="inline-flex items-center justify-center gap-2 bg-[#3390ec] hover:bg-[#2a7dd8] text-white font-medium px-6 py-3 rounded-lg transition-colors"
 				>
 					شروع کنید در تلگرام
-					<span class="text-xl">↗</span>
+					<span class="text-lg">↗</span>
 				</a>
 			</div>
 		</div>
 
-		<div class="text-center mt-8 text-gray-600 text-sm">
+		<div class="text-center mt-6 text-[#707579] dark:text-[#a8a8a8] text-xs">
 			<p>© ۲۰۲۴ منو - راه‌حل منوی دیجیتال برای رستوران‌ها و کافه‌ها</p>
 		</div>
 	</div>

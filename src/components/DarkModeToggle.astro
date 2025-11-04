@@ -1,0 +1,67 @@
+---
+---
+
+
+<button
+	id="dark-mode-toggle"
+	class="fixed top-4 left-4 z-50 p-3 rounded-full bg-[#ffffff] dark:bg-[#17212b] text-[#000000] dark:text-[#ffffff] shadow-md hover:bg-[#f0f0f0] dark:hover:bg-[#0e1621] transition-colors border border-[#e4e4e4] dark:border-[#2b2b2b]"
+	aria-label="تغییر حالت روشنایی/تاریک"
+	title="تغییر حالت روشنایی/تاریک"
+>
+	<!-- show sun in dark (to indicate switch to light), show moon in light -->
+	<span id="sun-icon" class="hidden dark:inline text-xl">☀️</span>
+	<span id="moon-icon" class="inline dark:hidden text-xl">🌙</span>
+</button>
+
+<script is:inline>
+	// Initialize dark mode immediately to prevent FOUC
+	(function() {
+		const html = document.documentElement;
+		const savedTheme = localStorage.getItem('theme');
+		const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+		
+		if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+			html.classList.add('dark');
+		} else {
+			html.classList.remove('dark');
+		}
+	})();
+</script>
+
+<script>
+	// Toggle dark mode
+	function toggleDarkMode() {
+		const html = document.documentElement;
+		const isDark = html.classList.contains('dark');
+		
+		if (isDark) {
+			html.classList.remove('dark');
+			localStorage.setItem('theme', 'light');
+		} else {
+			html.classList.add('dark');
+			localStorage.setItem('theme', 'dark');
+		}
+	}
+
+	// Attach click listener immediately; fallback to DOMContentLoaded if not found
+	(function attachToggle() {
+		const toggle = document.getElementById('dark-mode-toggle');
+		if (toggle) {
+			toggle.addEventListener('click', toggleDarkMode, { passive: true });
+		} else if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', attachToggle, { once: true });
+		}
+	})();
+
+	// Listen for system theme changes
+	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+		if (!localStorage.getItem('theme')) {
+			if (e.matches) {
+				document.documentElement.classList.add('dark');
+			} else {
+				document.documentElement.classList.remove('dark');
+			}
+		}
+	});
+</script>
+
